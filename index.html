@@ -1,0 +1,55 @@
+<h1>ФОРМА РЕГИСТРАЦИИ</h1>
+<form>
+<input type="text" placeholder="Email" id="Email"><br>
+<input type="password" placeholder="пароль" id="password"><br>
+<input type="password" placeholder="Повторите пароль" id="password1"><br>  
+</form>
+<p id="msg"></p><br>
+
+<button>ОТПРАВИТЬ</button>
+
+<script>
+function okay() {
+
+let email = document.getElementById("Email");
+if(email.value === "") {
+
+  let msg = document.getElementById("msg");
+  msg.textContent = "Ошибка: поле «Email» не может быть пустым!";
+  msg.style.color = "red";
+  msg.style.fontFamily = "Georgia, serif";
+}
+
+else {
+
+let password = document.getElementById("password");
+let password2 = document.getElementById("password1");
+if(password.value === password2.value) {
+
+  let msg = document.getElementById("msg");
+msg.textContent = "Данные отправлены";
+msg.style.color = "green";  
+msg.style.fontFamily = "Georgia, serif";  
+}
+  
+else {
+
+let msg = document.getElementById("msg");
+msg.textContent = "Ошибка: пароли не совпадают";
+msg.style.color = "red";  
+msg.style.fontFamily = "Georgia, serif";  
+}
+
+  
+}
+
+
+
+
+
+
+
+
+
+  
+</script>
